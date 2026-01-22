@@ -1,0 +1,14 @@
+# Ignore node_modules directory
+node_modules/
+cypress/screenshots/
+cypress/videos/
+cypress/reports/
+cypress.env.json
+.env
+.DS_Store
+*.log
+*.lock
+*.tmp
+*.cache
+*.env.*
+npm-debug.log*
